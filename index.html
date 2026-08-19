@@ -2,9 +2,90 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Piotra Brożyny, Technika Informatyka zajmującego się sprzętem, sieciami i stronami WWW.">
+    <title>Piotr Brożyna | Technik Informatyk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Moje Portfolio</h1>
+    <header class="site-header" id="start">
+        <div class="container nav-wrapper">
+            <a class="brand" href="#start" aria-label="Przejdź na początek strony">
+                <span class="brand-mark">/</span> PIOTR<span class="brand-accent">.DEV</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+                <a href="#o-mnie">O mnie</a>
+                <a href="#uslugi">Usługi</a>
+                <a href="#osiagniecia">Osiągnięcia</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section-grid" aria-labelledby="hero-title">
+            <div class="container hero-content">
+                <p class="eyebrow reveal">// dostępny do współpracy</p>
+                <h1 class="reveal" id="hero-title">Technologia,<br><span>sprzęt &amp; sieć.</span></h1>
+                <p class="hero-copy reveal">Łączę serwis sprzętowy, konfigurację sieci oraz tworzenie nowoczesnych stron internetowych w jedną spójną całość.</p>
+                <div class="hero-actions reveal">
+                    <a class="button button-primary" href="#kontakt">Porozmawiajmy <span aria-hidden="true">↗</span></a>
+                    <a class="button button-quiet" href="#osiagniecia">Zobacz osiągnięcia <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-meta reveal">
+                    <span><i class="status-dot"></i> Polska / zdalnie</span>
+                    <span>PL / EN</span>
+                </div>
+            </div>
+            <div class="hero-aside" aria-hidden="true">
+                <div class="terminal-card">
+                    <div class="terminal-top"><span></span><span></span><span></span><small>profile.json</small></div>
+                    <div class="terminal-code"><span class="code-muted">01</span> <b>{</b><br><span class="code-muted">02</span> &nbsp;<em>"role"</em>: <strong>"Technik Informatyk"</strong>,<br><span class="code-muted">03</span> &nbsp;<em>"qualifications"</em>: <strong>["INF.02", "INF.03"]</strong>,<br><span class="code-muted">04</span> &nbsp;<em>"status"</em>: <strong>true</strong><br><span class="code-muted">05</span> <b>}</b></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="o-mnie" aria-labelledby="about-title">
+            <div class="container two-column">
+                <div class="section-heading reveal"><p class="eyebrow">01 / o mnie</p><h2 id="about-title">Wykształcenie techniczne.<br><span>Praktyczne podejście.</span></h2></div>
+                <div class="about-copy reveal"><p>Jestem absolwentem technikum o profilu Technik Informatyk z potwierdzonymi kwalifikacjami zawodowymi INF.02 oraz INF.03.</p><p>Łączę wiedzę z zakresu sprzętu, sieci i serwerów z tworzeniem nowoczesnych aplikacji oraz stron WWW. Zajmuję się zarówno warstwą sprzętowo-sieciową, jak i rozwiązaniami internetowymi.</p><div class="signature">Piotr Brożyna <span>— Technik Informatyk</span></div></div>
+            </div>
+        </section>
+
+        <section class="services section" id="uslugi" aria-labelledby="services-title">
+            <div class="container"><div class="section-heading section-heading-wide reveal"><p class="eyebrow">02 / co oferuję</p><h2 id="services-title">Wsparcie, którego<br><span>potrzebujesz.</span></h2></div>
+                <div class="service-grid">
+                    <article class="service-card reveal"><span class="card-number">01</span><div class="service-icon">⌘</div><h3>Serwis &amp; Hardware</h3><p>Diagnoza, składanie, naprawa i optymalizacja komputerów oraz urządzeń peryferyjnych.</p><a href="#kontakt" aria-label="Zapytaj o serwis i hardware">Dowiedz się więcej <span>↗</span></a></article>
+                    <article class="service-card reveal"><span class="card-number">02</span><div class="service-icon">◌</div><h3>Sieci &amp; Administracja (INF.02)</h3><p>Konfiguracja sieci lokalnych, routerów, systemów operacyjnych oraz wsparcie IT.</p><a href="#kontakt" aria-label="Zapytaj o sieci i administrację">Dowiedz się więcej <span>↗</span></a></article>
+                    <article class="service-card reveal"><span class="card-number">03</span><div class="service-icon">&lt;/&gt;</div><h3>Tworzenie Stron WWW (INF.03)</h3><p>Projektowanie i wdrażanie responsywnych stron internetowych (HTML, CSS, JS).</p><a href="#kontakt" aria-label="Zapytaj o tworzenie stron WWW">Dowiedz się więcej <span>↗</span></a></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements section" id="osiagniecia" aria-labelledby="achievements-title">
+            <div class="container"><div class="section-heading section-heading-wide reveal"><p class="eyebrow">03 / osiągnięcia</p><h2 id="achievements-title">Rzeczy, które<br><span>mówią za mnie.</span></h2></div>
+                <div class="achievement-list">
+                    <article class="achievement-item reveal"><span class="achievement-year">INF.03</span><div><p class="achievement-type">KWALIFIKACJA ZAWODOWA</p><h3>Tworzenie i administrowanie stronami i aplikacjami internetowymi oraz bazami danych.</h3><p class="muted">Kwalifikacja INF.03</p></div><span class="achievement-arrow">↗</span></article>
+                    <article class="achievement-item reveal"><span class="achievement-year">INF.02</span><div><p class="achievement-type">KWALIFIKACJA ZAWODOWA</p><h3>Administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci.</h3><p class="muted">Kwalifikacja INF.02</p></div><span class="achievement-arrow">↗</span></article>
+                    <article class="achievement-item reveal"><span class="achievement-year">DYPLOM</span><div><p class="achievement-type">WYKSZTAŁCENIE</p><h3>Dyplom Technika Informatyka</h3><p class="muted">Ukończenie technikum o profilu informatycznym.</p></div><span class="achievement-arrow">↗</span></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="kontakt" aria-labelledby="contact-title">
+            <div class="container contact-layout"><div class="section-heading reveal"><p class="eyebrow">04 / kontakt</p><h2 id="contact-title">Masz temat?<br><span>Porozmawiajmy.</span></h2><p class="contact-intro">Opowiedz mi, czego potrzebujesz. Odpowiem w ciągu 24 godzin.</p><div class="social-links"><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="mailto:hello@example.com">Email <span>↗</span></a></div></div>
+                <form class="contact-form reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"><label for="name">Imię <span>*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="Jak masz na imię?" required><label for="email">Email <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="twoj@email.pl" required><label for="message">Wiadomość <span>*</span></label><textarea id="message" name="message" rows="5" placeholder="Napisz kilka słów o swoim projekcie..." required></textarea><button class="button button-primary" type="submit">Wyślij wiadomość <span aria-hidden="true">↗</span></button><p class="form-note" aria-live="polite"></p></form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-content"><span>© 2026 Piotr Brożyna</span><a href="#start">Do góry ↑</a><span>Projektuję. Naprawiam. Ułatwiam.</span></div></footer>
 </body>
 </html>
