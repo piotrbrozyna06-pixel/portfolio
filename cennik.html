@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Szczegółowa oferta, wycena projektów WWW, serwisu IT oraz cennik wynajmu sprzętu - Piotr Brożyna.">
+    <title>Oferta &amp; Cennik | Piotr Brożyna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header" id="start">
+        <div class="container nav-wrapper">
+            <a class="brand" href="index.html" aria-label="Powrót do strony głównej">
+                <span class="brand-mark">/</span> PIOTR<span class="brand-accent">.DEV</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+                <a href="index.html#o-mnie">O mnie</a>
+                <a href="index.html#uslugi">Usługi</a>
+                <a href="cennik.html" class="active" style="color: var(--accent);">Oferta &amp; Cennik</a>
+                <a href="index.html#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="offer section" style="padding-top: 4rem;">
+            <div class="container">
+                <a href="index.html" class="button button-quiet" style="margin-bottom: 2rem;">← Powrót do strony głównej</a>
+                
+                <div class="section-heading section-heading-wide reveal">
+                    <p class="eyebrow">// Pełna specyfikacja i cennik</p>
+                    <h1>Oferta, Projekty<br><span>&amp; Wynajem.</span></h1>
+                    <p style="color: var(--muted); max-width: 600px; margin-top: 1rem;">Zapoznaj się ze szczegółowym opisem realizowanych projektów, cennikiem usług serwisowych oraz warunkami wynajmu sprzętu mobilnego i przestrzeni serwerowej.</p>
+                </div>
+
+                <!-- 1. DETALICZNE OPISY PROJEKTÓW -->
+                <div class="offer-block reveal" id="projekty" style="margin-top: 3rem;">
+                    <h3 class="subsection-title">// Dedykowane projekty internetowe</h3>
+                    <p class="subsection-desc">Szczegółowe informacje o zamawianych aplikacjach i stronach www:</p>
+
+                    <div class="projects-grid">
+                        <article class="project-card">
+                            <div class="project-tag">Aplikacja Dedykowana</div>
+                            <h4>Interaktywna Strona Weselna</h4>
+                            <p>Kompleksowy system ułatwiający gościom odnalezienie swoich miejsc przy stołach. Zawiera wyszukiwarkę nazwisk na żywo, wizualny plan stołów oraz generowanie dedykowanego kodu QR na zaproszenia weselne.</p>
+                            <div class="project-tech"><span>Wyszukiwarka</span><span>Kod QR</span><span>Mobile Friendly</span></div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-tag">Custom Web Design</div>
+                            <h4>Strona WWW Dopasowana pod Klienta</h4>
+                            <p>Nowoczesna strona internetowa stworzona w oparciu o unikalny projekt graficzny. Pełna optymalizacja pod kątem urządzeń mobilnych, szybkości ładowania oraz podstawowego SEO.</p>
+                            <div class="project-tech"><span>Indywidualny Design</span><span>SEO</span><span>Formularz Kontaktowy</span></div>
+                        </article>
+
+                        <article class="project-card" id="uslugi-it">
+                            <div class="project-tag">Usługi Informatyczne</div>
+                            <h4>Serwis Hardware &amp; Administracja IT</h4>
+                            <p>Kompleksowa obsługa sprzętowa: profesjonalny dobór części i składanie komputerów, czyszczenie i wymiana past termoprzewodzących, konfiguracja routerów i sieci domowych.</p>
+                            <div class="project-tech"><span>INF.02</span><span>INF.03</span><span>Hardware</span></div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 2. CENNIK USŁUG -->
+                <div class="offer-block reveal" style="margin-top: 5rem;">
+                    <h3 class="subsection-title">// Szczegółowy Cennik Usług</h3>
+                    <div class="pricing-grid">
+                        <div class="pricing-card">
+                            <div class="pricing-header">
+                                <h4>Strona WWW / Wizytówka</h4>
+                                <div class="price">od 500 PLN</div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li>Indywidualny projekt dopasowany do branży</li>
+                                <li>Wdrożenie i podłączenie darmowego hostingu</li>
+                                <li>Podłączenie formularza kontaktowego na e-mail</li>
+                                <li>Pełna optymalizacja dla smartfonów</li>
+                            </ul>
+                        </div>
+
+                        <div class="pricing-card featured">
+                            <div class="badge">Bestseller</div>
+                            <div class="pricing-header">
+                                <h4>System Weselny (Strona + QR)</h4>
+                                <div class="price">Wycena indywidualna</div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li>Interaktywna wyszukiwarka miejsc i stołów</li>
+                                <li>Projekt dedykowanego kodu QR na zaproszenia</li>
+                                <li>Strona dostosowana pod smartfony gości</li>
+                                <li>Wsparcie i aktualizacja listy do dnia wesela</li>
+                            </ul>
+                        </div>
+
+                        <div class="pricing-card">
+                            <div class="pricing-header">
+                                <h4>Serwis PC &amp; Sieci LAN</h4>
+                                <div class="price">od 80 PLN / h</div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li>Diagnoza usterki i optymalizacja zestawu</li>
+                                <li>Konfiguracja sieci Wi-Fi i routerów</li>
+                                <li>Instalacja i czyszczenie systemów Windows/Linux</li>
+                                <li>Dojazd na terenie Łodzi / praca zdalna</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. SEKCJA WYNAJMU (RENTAL) -->
+                <div class="offer-block reveal" id="wynajem" style="margin-top: 5rem;">
+                    <h3 class="subsection-title">// Sprzęt &amp; Zasoby do Wypożyczenia</h3>
+                    <div class="rental-grid">
+                        
+                        <div class="rental-card">
+                            <div class="rental-icon">🔊</div>
+                            <div class="rental-content">
+                                <h4>Mobilny Wódkowóz (System Sound Vehicle)</h4>
+                                <p>Podświetlany, mobliny wózek ze wbudowanym wzmacniaczem audio, łącznością Bluetooth oraz dedykowanym zasilaniem z akumulatora 12V AGM. Niezależny od źródła zasilania prądem. Świetnie sprawdza się jako widowiskowa atrakcja na weselach, osiemnastkach i wydarzeniach plenerowych.</p>
+                                <div class="rental-footer">
+                                    <span class="rental-tag">Wynajem na doby / weekendy</span>
+                                    <a class="button button-primary" href="index.html#kontakt">Rezerwuj termin ↗</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rental-card">
+                            <div class="rental-icon">🖥️</div>
+                            <div class="rental-content">
+                                <h4>Zasoby Serwerowe (Docker / VPS / PufferPanel)</h4>
+                                <p>Wynajem odizolowanej przestrzeni na prywatnym serwerze domowym opartym na Ubuntu i CasaOS. Możliwość szybkiego postawienia serwerów gier (PufferPanel), własnej chmury plików lub bezpiecznego dostępu przez sieć Tailscale.</p>
+                                <div class="rental-footer">
+                                    <span class="rental-tag">Abonament miesięczny</span>
+                                    <a class="button button-primary" href="index.html#kontakt">Zapytaj o serwer ↗</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <span>© 2026 Piotr Brożyna</span>
+            <a href="#start">Do góry ↑</a>
+            <span>Projektuję. Naprawiam. Ułatwiam.</span>
+        </div>
+    </footer>
+</body>
+</html>

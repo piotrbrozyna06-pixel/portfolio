@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio Piotra Brożyny, Technika Informatyka zajmującego się sprzętem, sieciami i stronami WWW.">
+    <meta name="description" content="Portfolio Piotra Brożyny, Technika Informatyka zajmującego się sprzętem, sieciami, stronami WWW oraz wynajmem sprzętu.">
     <title>Piotr Brożyna | Technik Informatyk</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,17 +14,18 @@
 <body>
     <header class="site-header" id="start">
         <div class="container nav-wrapper">
-            <a class="brand" href="#start" aria-label="Przejdź na początek strony">
+            <a class="brand" href="index.html#start" aria-label="Przejdź na początek strony">
                 <span class="brand-mark">/</span> PIOTR<span class="brand-accent">.DEV</span>
             </a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
                 <span></span><span></span><span></span>
             </button>
             <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
-                <a href="#o-mnie">O mnie</a>
-                <a href="#uslugi">Usługi</a>
-                <a href="#osiagniecia">Osiągnięcia</a>
-                <a href="#kontakt">Kontakt</a>
+                <a href="index.html#o-mnie">O mnie</a>
+                <a href="index.html#uslugi">Usługi</a>
+                <a href="index.html#osiagniecia">Osiągnięcia</a>
+                <a href="cennik.html">Oferta &amp; Cennik</a>
+                <a href="index.html#kontakt">Kontakt</a>
             </nav>
         </div>
     </header>
@@ -34,10 +35,10 @@
             <div class="container hero-content">
                 <p class="eyebrow reveal">// dostępny do współpracy</p>
                 <h1 class="reveal" id="hero-title">Technologia,<br><span>sprzęt &amp; sieć.</span></h1>
-                <p class="hero-copy reveal">Łączę serwis sprzętowy, konfigurację sieci oraz tworzenie nowoczesnych stron internetowych w jedną spójną całość.</p>
+                <p class="hero-copy reveal">Jeżeli szukasz pomocy informatycznej to łączę serwis sprzętowy, konfigurację sieci oraz tworzenie nowoczesnych stron internetowych w jedną spójną całość.</p>
                 <div class="hero-actions reveal">
                     <a class="button button-primary" href="#kontakt">Porozmawiajmy <span aria-hidden="true">↗</span></a>
-                    <a class="button button-quiet" href="#osiagniecia">Zobacz osiągnięcia <span aria-hidden="true">↓</span></a>
+                    <a class="button button-quiet" href="cennik.html">Zobacz pełen cennik <span aria-hidden="true">→</span></a>
                 </div>
                 <div class="hero-meta reveal">
                     <span><i class="status-dot"></i> Polska / zdalnie</span>
@@ -59,12 +60,43 @@
             </div>
         </section>
 
+        <!-- SKRÓCONA SEKCJA USŁUG I OFERTY -->
         <section class="services section" id="uslugi" aria-labelledby="services-title">
-            <div class="container"><div class="section-heading section-heading-wide reveal"><p class="eyebrow">02 / co oferuję</p><h2 id="services-title">Wsparcie, którego<br><span>potrzebujesz.</span></h2></div>
+            <div class="container">
+                <div class="section-heading section-heading-wide reveal">
+                    <p class="eyebrow">02 / co robię</p>
+                    <h2 id="services-title">Usługi &amp; Projekty<br><span>w skrócie.</span></h2>
+                </div>
                 <div class="service-grid">
-                    <article class="service-card reveal"><span class="card-number">01</span><div class="service-icon">⌘</div><h3>Serwis &amp; Hardware</h3><p>Diagnoza, składanie, naprawa i optymalizacja komputerów oraz urządzeń peryferyjnych.</p><a href="#kontakt" aria-label="Zapytaj o serwis i hardware">Dowiedz się więcej <span>↗</span></a></article>
-                    <article class="service-card reveal"><span class="card-number">02</span><div class="service-icon">◌</div><h3>Sieci &amp; Administracja (INF.02)</h3><p>Konfiguracja sieci lokalnych, routerów, systemów operacyjnych oraz wsparcie IT.</p><a href="#kontakt" aria-label="Zapytaj o sieci i administrację">Dowiedz się więcej <span>↗</span></a></article>
-                    <article class="service-card reveal"><span class="card-number">03</span><div class="service-icon">&lt;/&gt;</div><h3>Tworzenie Stron WWW (INF.03)</h3><p>Projektowanie i wdrażanie responsywnych stron internetowych (HTML, CSS, JS).</p><a href="#kontakt" aria-label="Zapytaj o tworzenie stron WWW">Dowiedz się więcej <span>↗</span></a></article>
+                    <article class="service-card reveal">
+                        <span class="card-number">01</span>
+                        <div class="service-icon">&lt;/&gt;</div>
+                        <h3>Strony WWW</h3>
+                        <p>Projektowanie responsywnych stron internetowych weselnych z systemem kodów QR oraz projektów custom z dostosowaniem strony pod wymagania klienta</p>
+                        <a href="cennik.html#projekty">Szczegóły i projekty <span>↗</span></a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="card-number">02</span>
+                        <div class="service-icon">⌘</div>
+                        <h3>Serwis PC &amp; Sieci LAN</h3>
+                        <p>Diagnoza, składanie i naprawa komputerów, instalacja systemów oraz konfiguracja routerów i sieci lokalnych.</p>
+                        <a href="cennik.html#uslugi-it">Szczegóły serwisu <span>↗</span></a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="card-number">03</span>
+                        <div class="service-icon">🔊</div>
+                        <h3>Wynajem Sprzętu</h3>
+                        <p>Wypożyczenie Mobilnego Wódkowozu na imprezy oraz </p>
+                        <a href="cennik.html#wynajem">Szczegóły wynajmu <span>↗</span></a>
+                    </article>
+                </div>
+
+                <div class="offer-banner reveal" style="margin-top: 3rem; text-align: center; background: var(--surface); padding: 2.5rem; border: 1px solid var(--line);">
+                    <h3>Szukasz szczegółowego cennika i pełnej oferty?</h3>
+                    <p style="color: var(--muted); margin-bottom: 1.5rem;">Zobacz pełen zakres moich usług, gotowe pakiety oraz specyfikację wynajmu sprzętu.</p>
+                    <a class="button button-primary" href="cennik.html">Otwórz Pełny Cennik &amp; Ofertę <span aria-hidden="true">→</span></a>
                 </div>
             </div>
         </section>
@@ -80,12 +112,39 @@
         </section>
 
         <section class="contact section" id="kontakt" aria-labelledby="contact-title">
-            <div class="container contact-layout"><div class="section-heading reveal"><p class="eyebrow">04 / kontakt</p><h2 id="contact-title">Masz temat?<br><span>Porozmawiajmy.</span></h2><p class="contact-intro">Opowiedz mi, czego potrzebujesz. Odpowiem w ciągu 24 godzin.</p><div class="social-links"><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="mailto:hello@example.com">Email <span>↗</span></a></div></div>
-                <form class="contact-form reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"><label for="name">Imię <span>*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="Jak masz na imię?" required><label for="email">Email <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="twoj@email.pl" required><label for="message">Wiadomość <span>*</span></label><textarea id="message" name="message" rows="5" placeholder="Napisz kilka słów o swoim projekcie..." required></textarea><button class="button button-primary" type="submit">Wyślij wiadomość <span aria-hidden="true">↗</span></button><p class="form-note" aria-live="polite"></p></form>
+            <div class="container contact-layout">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">04 / kontakt</p>
+                    <h2 id="contact-title">Masz temat?<br><span>Porozmawiajmy.</span></h2>
+                    <p class="contact-intro">Opowiedz mi, czego potrzebujesz. Odpowiem w ciągu 24 godzin.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/piotrbrozyna06-pixel" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+                        <a href="mailto:piotr.brozyna06@gmail.com">Email <span>↗</span></a>
+                    </div>
+                </div>
+                <form class="contact-form reveal" action="https://formspree.io/f/xeajyzrj" method="POST">
+                    <label for="name">Imię <span>*</span></label>
+                    <input id="name" name="name" type="text" autocomplete="name" placeholder="Jak masz na imię?" required>
+                    
+                    <label for="email">Email <span>*</span></label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="twoj@email.pl" required>
+                    
+                    <label for="message">Wiadomość <span>*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Napisz kilka słów o swoim projekcie..." required></textarea>
+                    
+                    <button class="button button-primary" type="submit">Wyślij wiadomość <span aria-hidden="true">↗</span></button>
+                    <p class="form-note" aria-live="polite"></p>
+                </form>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer"><div class="container footer-content"><span>© 2026 Piotr Brożyna</span><a href="#start">Do góry ↑</a><span>Projektuję. Naprawiam. Ułatwiam.</span></div></footer>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <span>© 2026 Piotr Brożyna</span>
+            <a href="#start">Do góry ↑</a>
+            <span>Projektuję. Naprawiam. Ułatwiam.</span>
+        </div>
+    </footer>
 </body>
 </html>
